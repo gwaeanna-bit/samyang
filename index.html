@@ -1,37 +1,35 @@
 <!DOCTYPE html>
 <html lang="ko">
+
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>삼양식품</title>
-  <link rel="stylesheet" href="style.css" />
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="css/main_style.css" />
+  <script src="js/main_script.js" defer></script>
 </head>
+
 <body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">삼양식품</a>
 
-<header class="header">
-  <div class="container header-inner">
-   <a href="#" class="logo">삼양식품</a>
+      <form class="header-search" role="search">
+        <label for="searchInput" class="sr-only"></label>
+        <input type="text" id="searchInput" placeholder="삼양식품 소식과 제품을 검색해보세요" />
+        <button type="submit">검색</button>
+      </form>
 
-    <form class="header-search" role="search">
-      <label for="searchInput" class="sr-only"></label>
-      <input
-        type="text"
-        id="searchInput"
-        placeholder="삼양식품 소식과 제품을 검색해보세요"
-      />
-      <button type="submit">검색</button>
-    </form>
-
-    <nav>
-      <ul class="nav">
-        <li><a href="#" onclick="openStory()">고객지원</a></li>
-        <li><a href="#" onclick="openRecipe()">삼양mall</a></li>
-        <a class="buldak-link" href="https://buldak.com/kr/" target="_blank" rel="noopener noreferrer">
-  <img src="img/불닭닷컴.png" alt="불닭닷컴" />
-</a>
-      </ul>
-    </nav>
-  </div>
+      <nav>
+        <ul class="nav">
+          <li><a href="#" onclick="openStory()">고객지원</a></li>
+          <li><a href="#" onclick="openRecipe()">삼양mall</a></li>
+          <a class="buldak-link" href="https://buldak.com/kr/" target="_blank" rel="noopener noreferrer">
+            <img src="img/불닭닷컴.png" alt="불닭닷컴" />
+          </a>
+        </ul>
+      </nav>
+    </div>
 
 
     <!-- 네비게이션 -->
@@ -101,35 +99,35 @@
       </ul>
     </nav>
 
-  </div>
-  
-</header>
-
-
-<!-- 히어로 -->
-<section class="hero" aria-label="메인 배너">
-  <div class="hero-slider" id="heroSlider">
-
-    <div class="hero-slide is-active">
-      <img src="img/bbb.png" alt="삼닭 글로벌 캠페인 배너 1" />
-      <div class="hero-overlay">
-        <div class="container hero-content">
-          <h2>Global No.1 Spicy Brand</h2>
-          <p>한국에서 시작된 매운맛이 세계인의 식탁을 사로잡다</p>
-        </div>
-      </div>
-    </div>ㅂ
-    <div class="hero-slide">
-      <img src="img/samyang1.png" alt=" 2" />
-      <div class="hero-overlay">
-        <div class="container hero-content">
-          <h2>삼양라면</h2>
-          <p>삼양의 원조, 삼양라면은 기분에 충실한 삼양의 대표 브랜드입니다</p>
-        </div>
-      </div>
     </div>
 
-<!--     <div class="hero-slide">
+  </header>
+
+
+  <!-- 히어로 -->
+  <section class="hero" aria-label="메인 배너">
+    <div class="hero-slider" id="heroSlider">
+
+      <div class="hero-slide is-active">
+        <img src="img/bbb.png" alt="삼닭 글로벌 캠페인 배너 1" />
+        <div class="hero-overlay">
+          <div class="container hero-content">
+            <h2>Global No.1 Spicy Brand</h2>
+            <p>한국에서 시작된 매운맛이 세계인의 식탁을 사로잡다</p>
+          </div>
+        </div>
+      </div>ㅂ
+      <div class="hero-slide">
+        <img src="img/samyang1.png" alt=" 2" />
+        <div class="hero-overlay">
+          <div class="container hero-content">
+            <h2>삼양라면</h2>
+            <p>삼양의 원조, 삼양라면은 기분에 충실한 삼양의 대표 브랜드입니다</p>
+          </div>
+        </div>
+      </div>
+
+      <!--     <div class="hero-slide">
   <video
     class="hero-video"
     autoplay
@@ -142,209 +140,207 @@
     <source src="videos/hero3.webm" type="video/webm" />
     <source src="vid/mid_2.mp4" type="video/mp4" />
    브라우저가 video를 지원하지 않을 때 대체 텍스트 -->
-<!--     Your browser does not support the video tag.
+      <!--     Your browser does not support the video tag.
   </video>
           <h2>New Product Highlight</h2>
           <p>신제품을 만나보세요</p>
         </div>
       </div>
-    </div> --> 
+    </div> -->
 
-    <!-- 좌/우 버튼 -->
-    <button class="hero-arrow prev" type="button" aria-label="이전 배너">‹</button>
-    <button class="hero-arrow next" type="button" aria-label="다음 배너">›</button>
+      <!-- 좌/우 버튼 -->
+      <button class="hero-arrow prev" type="button" aria-label="이전 배너">‹</button>
+      <button class="hero-arrow next" type="button" aria-label="다음 배너">›</button>
 
-    <!-- 도트 -->
-    <div class="hero-dots" aria-label="배너 선택">
-      <button type="button" class="dot is-active" data-index="0" aria-label="1번 배너"></button>
-      <button type="button" class="dot" data-index="1" aria-label="2번 배너"></button>
-      <button type="button" class="dot" data-index="2" aria-label="3번 배너"></button>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- 지표 -->
-<section class="stats">
-  <div class="container stats-grid">
-    <div class="stat-box">
-      <h3>110개국 수출</h3>
-    </div>
-    <div class="stat-box">
-      <h3>46.1% 해외 매출 비중</h3>
-    </div>
-    <div class="stat-box">
-      <h3>해외 법인 6개</h3>
-    </div>
-  </div>
-</section>
-
-
-
-<!-- 신제품 -->
-<section class="products">
-  <div class="container">
-    <h2 class="section-title">신제품 소개</h2>
-    <div class="product-grid">
-      <div class="card">
-        <div class="ph"></div>
-        <h4>맵탱</h4>
-        <button>자세히 보기</button>
+      <!-- 도트 -->
+      <div class="hero-dots" aria-label="배너 선택">
+        <button type="button" class="dot is-active" data-index="0" aria-label="1번 배너"></button>
+        <button type="button" class="dot" data-index="1" aria-label="2번 배너"></button>
+        <button type="button" class="dot" data-index="2" aria-label="3번 배너"></button>
       </div>
-      <div class="card">
-        <div class="ph"></div>
-        <h4>불닭 145g</h4>
-        <button>자세히 보기</button>
+
+    </div>
+  </section>
+
+
+  <!-- 지표 -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat-box">
+        <h3>110개국 수출</h3>
       </div>
-      <div class="card">
-        <div class="ph"></div>
-        <h4>치즈 불닭</h4>
-        <button>자세히 보기</button>
+      <div class="stat-box">
+        <h3>46.1% 해외 매출 비중</h3>
+      </div>
+      <div class="stat-box">
+        <h3>해외 법인 6개</h3>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- 불닭 레시피 -->
-<section class="recipes">
-  <div class="container">
-    <div class="section-head">
-      <h2>불닭 레시피</h2>
-      <button class="link-btn">전체보기 →</button>
+
+
+  <!-- 신제품 -->
+  <section class="products">
+    <div class="container">
+      <h2 class="section-title">신제품 소개</h2>
+      <div class="product-grid">
+        <div class="card">
+          <div class="ph"></div>
+          <h4>맵탱</h4>
+          <button>자세히 보기</button>
+        </div>
+        <div class="card">
+          <div class="ph"></div>
+          <h4>불닭 145g</h4>
+          <button>자세히 보기</button>
+        </div>
+        <div class="card">
+          <div class="ph"></div>
+          <h4>치즈 불닭</h4>
+          <button>자세히 보기</button>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <div class="recipe-wrapper">
-      <button class="slide-btn left" onclick="slideRecipe(-1)">‹</button>
+  <!-- 불닭 레시피 -->
+  <section class="recipes">
+    <div class="container">
+      <div class="section-head">
+        <h2>불닭 레시피</h2>
+        <button class="link-btn">전체보기 →</button>
+      </div>
 
-      <div class="recipe-track" id="recipeTrack">
+      <div class="recipe-wrapper">
+        <button class="slide-btn left" onclick="slideRecipe(-1)">‹</button>
 
-        <article class="recipe-card">
-          <div class="thumb"></div>
-          <div class="card-body">
-            <div class="chip-row">
-              <span class="chip">BEST</span>
-              <span class="chip outline">10분</span>
+        <div class="recipe-track" id="recipeTrack">
+
+          <article class="recipe-card">
+            <div class="thumb"></div>
+            <div class="card-body">
+              <div class="chip-row">
+                <span class="chip">BEST</span>
+                <span class="chip outline">10분</span>
+              </div>
+              <h3>불닭 까르보나라</h3>
+              <p>크리미한 소스와 불닭의 매콤함 조합</p>
+              <div class="meta">
+                <span>난이도 ★★☆</span>
+                <span>조회 12,381</span>
+              </div>
+              <button class="primary">레시피 보기</button>
             </div>
-            <h3>불닭 까르보나라</h3>
-            <p>크리미한 소스와 불닭의 매콤함 조합</p>
-            <div class="meta">
-              <span>난이도 ★★☆</span>
-              <span>조회 12,381</span>
+          </article>
+
+          <article class="recipe-card">
+            <div class="thumb"></div>
+            <div class="card-body">
+              <div class="chip-row">
+                <span class="chip">HOT</span>
+              </div>
+              <h3>불닭 치즈볼</h3>
+              <p>간식으로 좋은 매콤 치즈볼</p>
+              <div class="meta">
+                <span>난이도 ★☆☆</span>
+                <span>조회 8,912</span>
+              </div>
+              <button class="primary">레시피 보기</button>
             </div>
-            <button class="primary">레시피 보기</button>
+          </article>
+
+        </div>
+
+        <button class="slide-btn right" onclick="slideRecipe(1)">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 뉴스 -->
+  <section class="news">
+    <div class="container">
+      <div class="section-head">
+        <h2>삼양뉴스</h2>
+        <div class="tabs">
+          <button class="tab active" onclick="filterNews('all')">전체</button>
+          <button class="tab" onclick="filterNews('press')">보도자료</button>
+          <button class="tab" onclick="filterNews('event')">이벤트</button>
+        </div>
+      </div>
+
+      <div class="news-grid">
+
+        <article class="news-card" data-category="press">
+          <div class="news-thumb"></div>
+          <div class="news-body">
+            <span class="category">보도자료</span>
+            <h4>불닭볶음면 글로벌 1억개 판매 돌파</h4>
+            <p>해외 매출 비중 46% 달성</p>
+            <span class="date">2026.01.10</span>
           </div>
         </article>
 
-        <article class="recipe-card">
-          <div class="thumb"></div>
-          <div class="card-body">
-            <div class="chip-row">
-              <span class="chip">HOT</span>
+
+        <!-- 유튭-->
+        <section class="youtube">
+          <div class="container">
+            <h2 class="section-title">삼양 유튜브</h2>
+
+            <div class="youtube-grid">
+              <div class="video-card" onclick="openVideo()">
+                <div class="video-thumb">
+                  <div class="play">▶</div>
+                </div>
+                <div class="video-info">
+                  <h4>[삼양1963]맛잘알 승제쌤Pic</h4>
+                  <span>조회수 120K · 3일 전</span>
+
+                </div>
+              </div>
+
+
+
             </div>
-            <h3>불닭 치즈볼</h3>
-            <p>간식으로 좋은 매콤 치즈볼</p>
-            <div class="meta">
-              <span>난이도 ★☆☆</span>
-              <span>조회 8,912</span>
-            </div>
-            <button class="primary">레시피 보기</button>
           </div>
-        </article>
+        </section>
+
+        <div class="modal" id="videoModal">
+          <div class="modal-content">
+            <button class="close" onclick="closeVideo()">✕</button>
+            <iframe width="100%" height="400" src="https://youtu.be/zmTvMFxJ8eQ?si=UzIqyOwN24cRL6at" frameborder="0"
+              allowfullscreen></iframe>
+          </div>
+        </div>
 
       </div>
+    </div>
+  </section>
 
-      <button class="slide-btn right" onclick="slideRecipe(1)">›</button>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2024 Samyang Foods</p>
+    </div>
+  </footer>
+
+
+  <!-- ================= 모달 ================= -->
+
+  <div class="modal" id="storyModal">
+    <div class="modal-content">
+      <button class="close" onclick="closeModal()">✕</button>
+      <h2>삼양식품 스토리</h2>
+      <p>1963년 삼양라면으로 시작한 대한민국 최초 라면 기업</p>
     </div>
   </div>
-</section>
 
-<!-- 뉴스 -->
-<section class="news">
-  <div class="container">
-    <div class="section-head">
-      <h2>삼양뉴스</h2>
-      <div class="tabs">
-        <button class="tab active" onclick="filterNews('all')">전체</button>
-        <button class="tab" onclick="filterNews('press')">보도자료</button>
-        <button class="tab" onclick="filterNews('event')">이벤트</button>
-      </div>
-    </div>
-
-    <div class="news-grid">
-
-      <article class="news-card" data-category="press">
-        <div class="news-thumb"></div>
-        <div class="news-body">
-          <span class="category">보도자료</span>
-          <h4>불닭볶음면 글로벌 1억개 판매 돌파</h4>
-          <p>해외 매출 비중 46% 달성</p>
-          <span class="date">2026.01.10</span>
-        </div>
-      </article>
-
-
-      <!-- 유튭-->
-  <section class="youtube">
-  <div class="container">
-    <h2 class="section-title">삼양 유튜브</h2>
-
-    <div class="youtube-grid">
-      <div class="video-card" onclick="openVideo()">
-        <div class="video-thumb">
-          <div class="play">▶</div>
-        </div>
-        <div class="video-info">
-          <h4>[삼양1963]맛잘알 승제쌤Pic</h4>
-          <span>조회수 120K · 3일 전</span>
-       
-        </div>
-      </div>
-
-
-      
+  <div class="modal" id="recipeModal">
+    <div class="modal-content">
+      <button class="close" onclick="closeModal()">✕</button>
+      <h2>불닭 레시피 모음</h2>
+      <p>전 세계를 강타한 불닭의 다양한 활용법</p>
     </div>
   </div>
-</section>
-
-<div class="modal" id="videoModal">
-  <div class="modal-content">
-    <button class="close" onclick="closeVideo()">✕</button>
-    <iframe width="100%" height="400"
-      src="https://youtu.be/zmTvMFxJ8eQ?si=UzIqyOwN24cRL6at"
-      frameborder="0"
-      allowfullscreen></iframe>
-  </div>
-</div>
-
-    </div>
-  </div>
-</section>
-
-<footer class="footer">
-  <div class="container footer-inner">
-    <p>© 2024 Samyang Foods</p>
-  </div>
-</footer>
-
-
-<!-- ================= 모달 ================= -->
-
-<div class="modal" id="storyModal">
-  <div class="modal-content">
-    <button class="close" onclick="closeModal()">✕</button>
-    <h2>삼양식품 스토리</h2>
-    <p>1963년 삼양라면으로 시작한 대한민국 최초 라면 기업</p>
-  </div>
-</div>
-
-<div class="modal" id="recipeModal">
-  <div class="modal-content">
-    <button class="close" onclick="closeModal()">✕</button>
-    <h2>불닭 레시피 모음</h2>
-    <p>전 세계를 강타한 불닭의 다양한 활용법</p>
-  </div>
-</div>
-
 </body>
+
 </html>
