@@ -1,0 +1,633 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Pretendard, sans-serif;
+}
+
+:root {
+  --primary: #e60012;
+  --dark: #111;
+  --gray: #f4f4f4;
+}
+
+body {
+  background: #fafafa;
+}
+
+.container {
+  width: 1200px;
+  margin: auto;
+}
+
+.header {
+  background: white;
+  border-bottom: 1px solid #eee;
+  padding: 20px 0;
+
+    /* 추가 */
+  position: relative;
+  z-index: 9999;
+}
+
+.mega {
+  /* 기존 속성 그대로 두고 아래만 추가 */
+  z-index: 10000;
+}
+
+
+.header-inner {
+  display: grid;
+  grid-template-columns: 180px 1fr auto;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #111;
+}
+.gnb {
+  position: relative;
+}
+
+.depth1 {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+.depth1 > li {
+  position: relative;
+}
+
+.depth1 > li > a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 600;
+  padding: 10px 0;
+  display: inline-block;
+}
+
+.depth1 > li:hover > a {
+  border-bottom: 3px solid #ff5a00;
+}
+
+/* 메가메뉴 */
+.mega {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 100vw;
+  background: #f5f5f5;
+  padding: 40px 80px;
+  display: none;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 40px;
+}
+
+.menu-item:hover .mega {
+  display: grid;
+}
+
+.mega-col h4 {
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #333;
+}
+
+.mega-col a {
+  display: block;
+  margin-bottom: 8px;
+  text-decoration: none;
+  color: #666;
+  font-size: 14px;
+}
+
+.mega-col a:hover {
+  color: #ff5a00;
+}
+
+/* 검색창 */
+.header-search {
+  display: flex;
+  justify-self: center;
+  width: 100%;
+  max-width: 600px;
+}
+
+.header-search input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px 0 0 8px;
+}
+
+.header-search button {
+  padding: 12px 24px;
+  background: #e60012;
+  color: white;
+  border: none;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+}
+
+.nav {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.hero {
+  height: 500px;
+  background: #ddd;
+  display: flex;
+  align-items: center;       /* 세로 가운데 */
+  justify-content: center;   /* 가로 가운데 */
+}
+
+.hero-content h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.buldak-link img{
+  width: 160px;   /* 원하는 크기 */
+  height: auto;   /* 비율 유지 (찌그러짐 방지) */
+}
+
+.stats {
+  padding: 80px 0;
+}
+
+.stats-grid {
+  display: flex;
+  gap: 40px;
+}
+
+.stat-box {
+  flex: 1;
+  background: var(--gray);
+  padding: 60px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.search-section {
+  padding: 40px 0;
+  background: white;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+}
+
+.search-box input {
+  width: 600px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px 0 0 8px;
+}
+
+.search-box button {
+  padding: 15px 30px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 0 8px 8px 0;
+}
+
+.products {
+  padding: 100px 0;
+  background: #fff;
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 50px;
+}
+
+.product-grid {
+  display: flex;
+  gap: 30px;
+}
+
+.card {
+  flex: 1;
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.ph {
+  height: 200px;
+  background: #eaeaea;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.recipes {
+  padding: 100px 0;
+}
+
+.recipe-row {
+  display: flex;
+  gap: 20px;
+}
+
+.recipe-card {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.news {
+  padding: 100px 0;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.news-box {
+  background: #7a2c2c;
+  height: 120px;
+}
+
+.footer {
+  background: #0f2240;
+  color: white;
+  padding: 40px 0;
+  margin-top: 100px;
+}
+
+/* 모달 */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  width: 800px;
+  padding: 60px;
+  border-radius: 16px;
+  position: relative;
+}
+
+.close {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  border: none;
+  background: none;
+  font-size: 20px;
+}
+
+section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.recipe-wrapper {
+  position: relative;
+}
+
+.recipe-track {
+  display: flex;
+  gap: 30px;
+  overflow: hidden;
+  scroll-behavior: smooth;
+}
+
+.recipe-card {
+  min-width: 320px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.recipe-card:hover {
+  transform: translateY(-8px);
+}
+
+.thumb {
+  height: 200px;
+  background: linear-gradient(135deg,#eee,#ddd);
+  border-radius: 20px 20px 0 0;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.chip-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.chip {
+  background: #e60012;
+  color: white;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+}
+
+.chip.outline {
+  background: none;
+  border: 1px solid #ccc;
+  color: #333;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin: 15px 0;
+  color: #777;
+}
+
+.primary {
+  width: 100%;
+  padding: 10px;
+  background: #111;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+}
+
+.tab {
+  padding: 6px 16px;
+  border: 1px solid #ccc;
+  background: white;
+  border-radius: 20px;
+}
+
+.tab.active {
+  background: #111;
+  color: white;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 30px;
+}
+
+.news-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.news-card:hover {
+  transform: translateY(-5px);
+}
+
+.news-thumb {
+  height: 180px;
+  background: #7a2c2c;
+}
+
+.news-body {
+  padding: 20px;
+}
+
+.category {
+  font-size: 12px;
+  color: #e60012;
+  font-weight: 600;
+}
+
+.date {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.youtube {
+  padding: 100px 0;
+}
+
+.youtube-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 30px;
+}
+
+.video-card {
+  cursor: pointer;
+}
+
+.video-thumb {
+  height: 200px;
+  background: #999;
+  position: relative;
+  border-radius: 16px;
+}
+
+.play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  font-size: 40px;
+  color: white;
+}
+
+.video-info {
+  margin-top: 10px;
+}
+
+.hero {
+  background: #ddd;
+}
+
+.hero-slider {
+  position: relative;
+  height: 100svh;       /* 원하는 높이로 조절 */
+   min-height: 700px;   /* 너무 작아지는 것 방지 */
+}
+
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  /* 추가 */
+  z-index: 0;
+  pointer-events: none;
+}
+
+
+.hero-slider {
+  position: relative;
+  height: 520px;
+  overflow: hidden;
+
+  /* 추가 */
+  width: 100%;
+  flex: 1 1 100%;
+  height: 100%;
+}
+
+
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 600ms ease;
+}
+
+.hero-slide.is-active {
+  opacity: 1;
+  z-index: 1;
+}
+
+.hero-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 텍스트 오버레이 */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;     /* 세로 가운데 */
+  justify-content: center; /* 가로 가운데 */
+  text-align: center;
+  padding: 0 20px;
+  /* 텍스트 가독성 위한 어두운 오버레이(원치 않으면 제거) */
+  background: linear-gradient(
+    rgba(0,0,0,0.35),
+    rgba(0,0,0,0.35)
+  );
+}
+
+.hero-content h2 {
+  font-size: 48px;
+  margin-bottom: 14px;
+  color: #fff;
+}
+
+.hero-content p {
+  font-size: 16px;
+  color: rgba(255,255,255,0.9);
+}
+
+/* 좌/우 버튼 */
+.hero-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  background: rgba(0,0,0,0.45);
+  color: #fff;
+  font-size: 26px;
+  z-index: 2;
+}
+
+.hero-arrow.prev { left: 18px; }
+.hero-arrow.next { right: 18px; }
+
+/* 도트 */
+.hero-dots {
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 2;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: rgba(255,255,255,0.45);
+}
+
+.dot.is-active {
+  background: rgba(255,255,255,0.95);
+  width: 26px; /* 활성 도트 길게 */
+}
+
+.youtube-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.video-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  position: relative;
+}
+
+.play {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 40px;
+}
+
+@media (max-width: 1024px) {
+  .youtube-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .youtube-grid { grid-template-columns: 1fr; }
+}
